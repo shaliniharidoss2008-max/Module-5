@@ -57,4 +57,6 @@ Addition: 25
 Subtraction: 15
 Division: 4.0
 ```
+# Result
+Thus, the program to calculate addition, subtraction and division using multiple inheritance was written and executed successfully, and the output was verified.
 
